@@ -18,6 +18,10 @@ The editor validates as you go: tile counts, parse errors, and a live preview of
 
 Missed a call or threw a live tile? The notes under the coach flag it. When the hand ends, a review panel replays the game log — coaching stays hidden in multiplayer for fairness.
 
+New to the game? The **Rules** page explains tiles, the Charleston, pungs/kongs/quints, jokers, and winning — the coach's advice makes a lot more sense once you know why it wants you to pass three tiles to the right.
+
+![Rules](https://raw.githubusercontent.com/wiki/JRAdams472/mahjong-tutor/shots/rules.png)
+
 ## Between games
 
 - **Analyze** — paste any rack to see its best fits and per-tile discard grades.
